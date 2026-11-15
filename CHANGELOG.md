@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-15
+
+The README contents list now sits under the header inside the expander.
+
 ## Unreleased
 
 * Bridge Config Lifecycle Management via `prohelp_cli.config_keys` (path dep on sibling `config-lifecycle`, formerly `config-key-sanitation`).

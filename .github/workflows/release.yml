@@ -38,14 +38,14 @@ jobs:
       - name: Checkout prohelp (path dependency)
         uses: actions/checkout@v7
         with:
-          repository: openshellorg/prohelp
+          repository: FreeCLI/prohelp
           ref: v0.2.3
           path: prohelp
 
       - name: Checkout config-lifecycle (path dependency)
         uses: actions/checkout@v7
         with:
-          repository: openshellorg/config-lifecycle
+          repository: FreeCLI/config-lifecycle
           path: config-lifecycle
 
       - name: Setup D compiler
@@ -117,13 +117,13 @@ jobs:
           body: |
             ## prohelp-cli ${{ steps.ver.outputs.version }}
 
-            D CLI-framework **library** for wiring [prohelp](https://github.com/openshellorg/prohelp) into app routers (e.g. arsd.cli).
+            D CLI-framework **library** for wiring [prohelp](https://github.com/FreeCLI/prohelp) into app routers (e.g. arsd.cli).
 
             ### What to use in production
 
             Add `prohelp-cli` as a DUB dependency in *your* CLI. The product binaries users run are still:
 
-            - `prohelp` / `help` from [openshellorg/prohelp](https://github.com/openshellorg/prohelp)
+            - `prohelp` / `help` from [FreeCLI/prohelp](https://github.com/FreeCLI/prohelp)
             - your own app binary that calls `intercept`
 
             ### Demo binary (CI smoke)

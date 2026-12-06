@@ -4,7 +4,7 @@
 *prohelp-cli* connects xref:prohelp::index.adoc[Prohelp] (progressive *help*) to command-line *application* frameworks (parsing, routing, subcommands).
 
 There is no widely agreed term for "library that builds CLI tools" versus "program that *is* a CLI."
-In OpenShellOrg naming:
+In FreeCLI naming:
 
 * *prohelp* — help engine, specification, preview tool, global `help` binary, C-oriented library core
 * *prohelp-cli* — bridges that wire Prohelp into D CLI routers (and future adapters)

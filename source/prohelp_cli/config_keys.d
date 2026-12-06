@@ -3,7 +3,7 @@ module prohelp_cli.config_keys;
 /**
  * Config Lifecycle Management bridge for CLI apps using prohelp-cli.
  *
- * Re-exports openshellorg/config-lifecycle and provides a small helper
+ * Re-exports FreeCLI/config-lifecycle and provides a small helper
  * to scan key=value config text and print protocol alerts to stderr.
  */
 

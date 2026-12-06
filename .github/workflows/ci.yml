@@ -28,14 +28,14 @@ jobs:
       - name: Checkout prohelp (path dependency)
         uses: actions/checkout@v7
         with:
-          repository: openshellorg/prohelp
+          repository: FreeCLI/prohelp
           ref: v0.2.3
           path: prohelp
 
       - name: Checkout config-lifecycle (path dependency)
         uses: actions/checkout@v7
         with:
-          repository: openshellorg/config-lifecycle
+          repository: FreeCLI/config-lifecycle
           path: config-lifecycle
 
       - name: Setup D compiler

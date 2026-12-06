@@ -1,9 +1,9 @@
 {
     "name": "prohelp-cli",
     "description": "CLI framework bridges for Prohelp — D integration with arsd.cli and related routers",
-    "authors": ["OpenShellOrg", "dev-centr"],
+    "authors": ["FreeCLI", "dev-centr"],
     "license": "GPL-3.0",
-    "homepage": "https://github.com/openshellorg/prohelp-cli",
+    "homepage": "https://github.com/FreeCLI/prohelp-cli",
     "targetType": "library",
     "dependencies": {
         "prohelp": {

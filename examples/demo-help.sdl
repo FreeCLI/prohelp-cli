@@ -1,6 +1,6 @@
 command "prohelp-cli-demo" {
     summary "Demo of prohelp-cli linking progressive help into a host CLI"
-    description "Sample binary from openshellorg/prohelp-cli. Proves the bridge library builds and intercepts help triggers. Real apps use prohelp-cli as a DUB dependency, not this demo."
+    description "Sample binary from FreeCLI/prohelp-cli. Proves the bridge library builds and intercepts help triggers. Real apps use prohelp-cli as a DUB dependency, not this demo."
 
     section "usage" {
         summary "How to run the demo"

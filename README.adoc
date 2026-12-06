@@ -8,34 +8,34 @@ ifdef::env-github[]
 ++++
 <a id="readme-top"></a>
 <div align="center">
-<a href="https://github.com/openshellorg/prohelp-cli/graphs/contributors"><img src="https://img.shields.io/github/contributors/openshellorg/prohelp-cli.svg?style=for-the-badge" alt="Contributors"></a>
-<a href="https://github.com/openshellorg/prohelp-cli/network/members"><img src="https://img.shields.io/github/forks/openshellorg/prohelp-cli.svg?style=for-the-badge" alt="Forks"></a>
-<a href="https://github.com/openshellorg/prohelp-cli/stargazers"><img src="https://img.shields.io/github/stars/openshellorg/prohelp-cli.svg?style=for-the-badge" alt="Stars"></a>
-<a href="https://github.com/openshellorg/prohelp-cli/issues"><img src="https://img.shields.io/github/issues/openshellorg/prohelp-cli.svg?style=for-the-badge" alt="Issues"></a>
+<a href="https://github.com/FreeCLI/prohelp-cli/graphs/contributors"><img src="https://img.shields.io/github/contributors/FreeCLI/prohelp-cli.svg?style=for-the-badge" alt="Contributors"></a>
+<a href="https://github.com/FreeCLI/prohelp-cli/network/members"><img src="https://img.shields.io/github/forks/FreeCLI/prohelp-cli.svg?style=for-the-badge" alt="Forks"></a>
+<a href="https://github.com/FreeCLI/prohelp-cli/stargazers"><img src="https://img.shields.io/github/stars/FreeCLI/prohelp-cli.svg?style=for-the-badge" alt="Stars"></a>
+<a href="https://github.com/FreeCLI/prohelp-cli/issues"><img src="https://img.shields.io/github/issues/FreeCLI/prohelp-cli.svg?style=for-the-badge" alt="Issues"></a>
 <br />
 <h3 align="center">Prohelp CLI bridges</h3>
 <p align="center">
 CLI framework bridges for Prohelp (arsd.cli and related routers).<br />
-<a href="https://github.com/openshellorg/prohelp-cli/issues">Report Bug</a>
+<a href="https://github.com/FreeCLI/prohelp-cli/issues">Report Bug</a>
 &middot;
-<a href="https://github.com/openshellorg/prohelp-cli/issues">Request Feature</a>
+<a href="https://github.com/FreeCLI/prohelp-cli/issues">Request Feature</a>
 </p>
 </div>
 ++++
 endif::[]
 
 ifndef::env-github[]
-image:https://img.shields.io/github/contributors/openshellorg/prohelp-cli.svg?style=for-the-badge[Contributors,link=https://github.com/openshellorg/prohelp-cli/graphs/contributors]
-image:https://img.shields.io/github/forks/openshellorg/prohelp-cli.svg?style=for-the-badge[Forks,link=https://github.com/openshellorg/prohelp-cli/network/members]
-image:https://img.shields.io/github/stars/openshellorg/prohelp-cli.svg?style=for-the-badge[Stars,link=https://github.com/openshellorg/prohelp-cli/stargazers]
-image:https://img.shields.io/github/issues/openshellorg/prohelp-cli.svg?style=for-the-badge[Issues,link=https://github.com/openshellorg/prohelp-cli/issues]
+image:https://img.shields.io/github/contributors/FreeCLI/prohelp-cli.svg?style=for-the-badge[Contributors,link=https://github.com/FreeCLI/prohelp-cli/graphs/contributors]
+image:https://img.shields.io/github/forks/FreeCLI/prohelp-cli.svg?style=for-the-badge[Forks,link=https://github.com/FreeCLI/prohelp-cli/network/members]
+image:https://img.shields.io/github/stars/FreeCLI/prohelp-cli.svg?style=for-the-badge[Stars,link=https://github.com/FreeCLI/prohelp-cli/stargazers]
+image:https://img.shields.io/github/issues/FreeCLI/prohelp-cli.svg?style=for-the-badge[Issues,link=https://github.com/FreeCLI/prohelp-cli/issues]
 
 = Prohelp CLI bridges
 
 CLI framework bridges for Prohelp (arsd.cli and related routers).
 
-link:https://github.com/openshellorg/prohelp-cli/issues[Report Bug] ·
-link:https://github.com/openshellorg/prohelp-cli/issues[Request Feature]
+link:https://github.com/FreeCLI/prohelp-cli/issues[Report Bug] ·
+link:https://github.com/FreeCLI/prohelp-cli/issues[Request Feature]
 endif::[]
 
 ++++
@@ -49,7 +49,7 @@ toc::[]
 
 == About The Project
 
-**prohelp-cli** connects link:https://github.com/openshellorg/prohelp[Prohelp] (progressive *help*) to command-line *application* frameworks (parsing, routing, subcommands).
+**prohelp-cli** connects link:https://github.com/FreeCLI/prohelp[Prohelp] (progressive *help*) to command-line *application* frameworks (parsing, routing, subcommands).
 
 * **prohelp** — help engine, specification, preview tool, global `help` binary, C-oriented library core
 * **prohelp-cli** — bridges that wire Prohelp into D CLI routers (and future adapters)
@@ -59,10 +59,10 @@ This package is a **library**. Your app is the binary. CI builds a small **`proh
 === Config Lifecycle Management
 
 CLI authors who load user/project config should scan keys with
-link:https://github.com/openshellorg/config-lifecycle[`config-lifecycle`]
+link:https://github.com/FreeCLI/config-lifecycle[`config-lifecycle`]
 (re-exported as `prohelp_cli.config_keys`).
 Never drop detection of expired keys — see the
-link:https://docs.opensh.org/open-shell-org/standard-config-lifecycle-management.html[SOS protocol].
+link:https://docs.freecli.org/freecli/standard-config-lifecycle-management.html[the FreeCLI Config Lifecycle Management protocol].
 
 Demo smoke: `prohelp-cli-demo check-config` (requires sibling checkout of `config-lifecycle`).
 
@@ -109,7 +109,7 @@ dub build -c demo
 === When to use what
 
 | Goal | Use | Not
-| Progressive help only, C/BetterC | link:https://github.com/openshellorg/prohelp[prohelp] library | prohelp-cli
+| Progressive help only, C/BetterC | link:https://github.com/FreeCLI/prohelp[prohelp] library | prohelp-cli
 | New D CLI with subcommands | **prohelp-cli** + link:https://opendlang.org/library/arsd.cli.html[arsd.cli] + prohelp | Raw intercept only
 | Author/preview help.sdl | `prohelp` executable from prohelp repo | —
 | Global `help <command>` on PATH | `help` binary from prohelp | —
@@ -120,16 +120,16 @@ dub build -c demo
 ++++
 == Dependencies
 
-* link:https://github.com/openshellorg/prohelp[prohelp] — progressive help library
+* link:https://github.com/FreeCLI/prohelp[prohelp] — progressive help library
 * link:https://opendlang.org/library/arsd.cli.html[arsd.cli] — OpenD CLI router
 
 See link:CHANGELOG.md[CHANGELOG.md].
 
 == Contact
 
-Open Shell Org — openshell@devcentr.org
+FreeCLI — openshell@devcentr.org
 
-* Project: https://github.com/openshellorg/prohelp-cli
+* Project: https://github.com/FreeCLI/prohelp-cli
 * Site: https://openshellorg.github.io
 
 ++++

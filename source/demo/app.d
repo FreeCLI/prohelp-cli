@@ -26,14 +26,18 @@ void main(string[] args) {
     }
     if (args.length < 2) {
         // Default into help so the demo is useful when run bare
-        intercept([args.length ? args[0] : "prohelp-cli-demo", "?"], config);
+        intercept([args.length ? args[0] : "prohelp-cli-demo", "-help"], config);
         return;
     }
-    if (intercept(args, config)) {
+    auto helpResult = interceptHelp(args, config);
+    if (helpResult.consumed) {
+        import core.stdc.stdlib : exit;
+        if (helpResult.exitCode != 0)
+            exit(helpResult.exitCode);
         return;
     }
     writeln("prohelp-cli-demo: not a help trigger.");
-    writeln("Try:  prohelp-cli-demo ?");
+    writeln("Try:  prohelp-cli-demo --help");
     writeln("      prohelp-cli-demo check-config");
     writeln("This binary is a CI/release smoke demo. Wire prohelp-cli into your own CLI for production.");
 }

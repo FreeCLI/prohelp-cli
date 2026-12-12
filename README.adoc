@@ -103,7 +103,7 @@ int main(string[] args) {
 [source,shell]
 ----
 dub build -c demo
-./prohelp-cli-demo ?
+./prohelp-cli-demo --help
 ----
 
 === When to use what

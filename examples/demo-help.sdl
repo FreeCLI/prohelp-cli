@@ -5,8 +5,8 @@ command "prohelp-cli-demo" {
     section "usage" {
         summary "How to run the demo"
         content "prohelp-cli-demo ?   |   prohelp-cli-demo ?:i"
-        example "Progressive help" "prohelp-cli-demo ?"
-        example "Interactive TUI" "prohelp-cli-demo ?:i"
+        example "Progressive help" "prohelp-cli-demo --help"
+        example "Interactive TUI" "prohelp-cli-demo --help/i"
     }
 
     section "integration" {

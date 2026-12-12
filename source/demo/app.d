@@ -7,7 +7,7 @@ version (ProhelpCliDemo) {
     private enum embeddedHelp = import("demo-help.sdl");
 }
 
-void main(string[] args) {
+int main(string[] args) {
     auto config = InterceptConfig.fromContent(embeddedHelp, "demo-help.sdl");
     if (args.length >= 2 && args[1] == "check-config") {
         // Paths assume `dub run` from the package root with a sibling config-lifecycle checkout.
@@ -22,22 +22,19 @@ void main(string[] args) {
             stderr.writeln("prohelp-cli-demo: check-config skipped: ", e.msg);
             stderr.writeln("Run from prohelp-cli package root with sibling config-lifecycle.");
         }
-        return;
+        return 0;
     }
     if (args.length < 2) {
         // Default into help so the demo is useful when run bare
-        intercept([args.length ? args[0] : "prohelp-cli-demo", "-help"], config);
-        return;
+        return interceptHelp([args.length ? args[0] : "prohelp-cli-demo", "-help"], config).exitCode;
     }
     auto helpResult = interceptHelp(args, config);
     if (helpResult.consumed) {
-        import core.stdc.stdlib : exit;
-        if (helpResult.exitCode != 0)
-            exit(helpResult.exitCode);
-        return;
+        return helpResult.exitCode;
     }
     writeln("prohelp-cli-demo: not a help trigger.");
     writeln("Try:  prohelp-cli-demo --help");
     writeln("      prohelp-cli-demo check-config");
     writeln("This binary is a CI/release smoke demo. Wire prohelp-cli into your own CLI for production.");
+    return 0;
 }

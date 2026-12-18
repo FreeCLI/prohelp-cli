@@ -123,7 +123,7 @@ dub build -c demo
 * link:https://github.com/FreeCLI/prohelp[prohelp] — progressive help library
 * link:https://opendlang.org/library/arsd.cli.html[arsd.cli] — OpenD CLI router
 
-See link:CHANGELOG.md[CHANGELOG.md].
+See link:CHANGELOG.adoc[CHANGELOG.adoc].
 
 == Contact
 

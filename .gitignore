@@ -1,7 +1,7 @@
 ﻿*
 !.gitignore
 !README.adoc
-!CHANGELOG.md
+!CHANGELOG.adoc
 !dub.json
 !source/
 !source/**

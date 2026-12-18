@@ -13,7 +13,7 @@
 | *prohelp-cli* + https://opendlang.org/library/arsd.cli.html[arsd.cli] (or similar) + prohelp
 | Raw intercept only
 
-| Author/preview help.sdl before shipping
+| Author/preview help.kdl before shipping
 | `prohelp` executable from prohelp repo
 | —
 

@@ -111,7 +111,7 @@ dub build -c demo
 | Goal | Use | Not
 | Progressive help only, C/BetterC | link:https://github.com/FreeCLI/prohelp[prohelp] library | prohelp-cli
 | New D CLI with subcommands | **prohelp-cli** + link:https://opendlang.org/library/arsd.cli.html[arsd.cli] + prohelp | Raw intercept only
-| Author/preview help.sdl | `prohelp` executable from prohelp repo | —
+| Author/preview help.kdl | `prohelp` executable from prohelp repo | —
 | Global `help <command>` on PATH | `help` binary from prohelp | —
 | Python/Rust/Go CLI | Prohelp via FFI + your framework | prohelp-cli (D-only bridges)
 

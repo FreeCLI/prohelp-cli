@@ -4,11 +4,11 @@ import std.stdio;
 import prohelp_cli;
 
 version (ProhelpCliDemo) {
-    private enum embeddedHelp = import("demo-help.sdl");
+    private enum embeddedHelp = import("demo-help.kdl");
 }
 
 int main(string[] args) {
-    auto config = InterceptConfig.fromContent(embeddedHelp, "demo-help.sdl");
+    auto config = InterceptConfig.fromContent(embeddedHelp, "demo-help.kdl");
     if (args.length >= 2 && args[1] == "check-config") {
         // Paths assume `dub run` from the package root with a sibling config-lifecycle checkout.
         import std.file : readText;

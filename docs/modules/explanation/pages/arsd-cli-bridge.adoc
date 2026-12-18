@@ -30,7 +30,7 @@ Public methods become subcommands (`func`, `other`). Flags map to parameters. `-
 
 Prohelp is documentation-oriented:
 
-* Authored help tree (future: `help/<version>/…` folders + per-level `help.sdl`)
+* Authored help tree (future: `help/<version>/…` folders + per-level `help.kdl`)
 * Strict screen budgets (20 / 40 / 60 lines)
 * Dominance-ranked options, locales, optional full-screen browser
 * Not a substitute for `--flag` parsing
@@ -56,17 +56,17 @@ Keep **execution names** and **help folder names** aligned when it helps mental 
 ----
 source/app.d          → runCli!TarApp
 help/1.0.0/
-  help.sdl            → command overview (syntax lives here, not a "usage/" folder)
-  create/help.sdl     → mirrors TarApp.create
-  extract/help.sdl
+  help.kdl            → command overview (syntax lives here, not a "usage/" folder)
+  create/help.kdl     → mirrors TarApp.create
+  extract/help.kdl
 ----
 
 * `mytool create …` → arsd.cli dispatches to `create`
-* `mytool ? create` → Prohelp loads `create/help.sdl`
+* `mytool ? create` → Prohelp loads `create/help.kdl`
 
-Prohelp does **not** need to list child sections in SDL when using the folder tree model — **subdirectory names are the next navigation tokens**.
+Prohelp does **not** need to list child topics in KDL when using the folder tree model — **subdirectory names are the next navigation tokens**.
 
-Uncategorized topics belong under `misc/`, not loose `.sdl` files beside `help.sdl`.
+Uncategorized topics belong under `misc/`, not loose `.kdl` files beside `help.kdl`.
 
 == What arsd.cli will not give you
 

@@ -25,13 +25,6 @@ jobs:
         with:
           path: prohelp-cli
 
-      - name: Checkout prohelp (path dependency)
-        uses: actions/checkout@v7
-        with:
-          repository: FreeCLI/prohelp
-          ref: v0.2.3
-          path: prohelp
-
       - name: Checkout config-lifecycle (path dependency)
         uses: actions/checkout@v7
         with:
@@ -56,5 +49,6 @@ jobs:
         shell: bash
         run: |
           if [ -f prohelp-cli-demo.exe ]; then BIN=./prohelp-cli-demo.exe; else BIN=./prohelp-cli-demo; fi
-          "$BIN" --help || "$BIN" ?
+          "$BIN"
+          "$BIN" --help
           "$BIN" check-config || true

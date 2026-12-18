@@ -24,10 +24,6 @@ int main(string[] args) {
         }
         return 0;
     }
-    if (args.length < 2) {
-        // Default into help so the demo is useful when run bare
-        return interceptHelp([args.length ? args[0] : "prohelp-cli-demo", "-help"], config).exitCode;
-    }
     auto helpResult = interceptHelp(args, config);
     if (helpResult.consumed) {
         return helpResult.exitCode;

@@ -3,7 +3,7 @@ command "prohelp-cli-demo" {
     description "Sample binary from FreeCLI/prohelp-cli. Proves the bridge library builds and intercepts help triggers. Real apps use prohelp-cli as a DUB dependency, not this demo."
     topic "usage" {
         summary "How to run the demo"
-        content "prohelp-cli-demo ?   |   prohelp-cli-demo ?:i"
+        content "prohelp-cli-demo help  |  prohelp-cli-demo --help/i"
         example "Progressive help" "prohelp-cli-demo --help"
         example "Interactive TUI" "prohelp-cli-demo --help/i"
     }

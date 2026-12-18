@@ -35,13 +35,6 @@ jobs:
         with:
           path: prohelp-cli
 
-      - name: Checkout prohelp (path dependency)
-        uses: actions/checkout@v7
-        with:
-          repository: FreeCLI/prohelp
-          ref: v0.2.3
-          path: prohelp
-
       - name: Checkout config-lifecycle (path dependency)
         uses: actions/checkout@v7
         with:

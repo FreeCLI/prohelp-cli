@@ -6,7 +6,7 @@
     "homepage": "https://github.com/FreeCLI/prohelp-cli",
     "targetType": "library",
     "dependencies": {
-        "prohelp": "~>0.7.0",
+        "prohelp": "~>0.8.0",
         "config-lifecycle": {
             "path": "../config-lifecycle"
         }
